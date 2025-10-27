@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Created by Louloua Dabyan on October 10, 2025 -->
+  <meta charset="UTF-8">
+  <title>Exercise 5: CSS Positioning</title>
+
+  <style>
+    
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: Georgia, serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f5f5f5;
+      line-height: 1.6;
+    }
+
+   
+    header {
+      position: relative; 
+      background-color: #2c3e50;
+      color: white;
+      padding: 30px;
+      margin-bottom: 25px; 
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    .badge {
+      position: absolute; 
+      top: 20px;
+      right: 20px;
+      background-color: #e67e22;
+      color: white;
+      padding: 6px 15px;
+      font-size: 0.9em;
+      font-weight: bold;
+      border-radius: 3px;
+    }
+
+   
+    #main-content {
+      width: 65%;
+      display: inline-block;
+      vertical-align: top;
+      background-color: white;
+      padding: 20px; 
+    }
+
+    #main-content h2 {
+      color: #2c3e50;
+      margin-top: 0;
+    }
+
+    #main-content p {
+      margin-bottom: 15px;
+    }
+
+
+    #sidebar {
+      width: 30%;
+      display: inline-block;
+      vertical-align: top;
+      margin-left: 5%; 
+      background-color: #ecf0f1;
+      border: 3px solid #6b7a8a; 
+      padding: 30px; 
+    }
+
+    #sidebar h3 {
+      margin-top: 0;
+      color: #2c3e50;
+      font-size: 1.2em;
+    }
+
+    #sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    #sidebar li {
+      padding: 8px 0;
+      border-bottom: 1px solid #bdc3c7;
+    }
+
+    #sidebar li:last-child {
+      border-bottom: none;
+    }
+
+    /* ---------- FOOTER (STICKY) ---------- */
+    footer {
+      position: sticky;
+      bottom: 0;
+      background-color: #34495e;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>My Design Blog</h1>
+    <div class="badge">Featured Post</div>
+  </header>
+
+  <div id="main-content">
+    <h2>Understanding CSS Layout</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua...</p>
+    <p>Fusce id ullamcorper elit. Morbi sed nisl auctor, lobortis metus at, lacinia turpis...</p>
+    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur...</p>
+    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium...</p>
+    <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit...</p>
+    <p>Phasellus rhoncus placerat viverra...</p>
+  </div>
+
+  <div id="sidebar">
+    <h3>Recent Posts</h3>
+    <ul>
+      <li>Getting Started with CSS</li>
+      <li>HTML Fundamentals</li>
+      <li>Web Design Principles</li>
+      <li>Color Theory Basics</li>
+      <li>Typography on the Web</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 My Design Blog. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
